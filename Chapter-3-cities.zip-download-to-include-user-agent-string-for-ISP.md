@@ -4,6 +4,7 @@
     headers={ 'User-Agent':'right here some Bacon' }
     url='http://ipython.rossant.net/'
     filename='cities.zip'
+    folder='geodata'
     fullurl=url+filename
     req=urllib2.Request(fullurl,None,headers)
     rep=urllib2.urlopen(req).read()
