@@ -1,7 +1,7 @@
     #Crispy
     def grid():
         import numpy as np
-        x=np.random.randn(1000)
+        x=np.random.randn(10)
         matplotlib.rcParams['axes.color_cycle']=['r','k','c']
         matplotlib.pyplot.plot(x, np.sin(x), '-r', label='sin')
         matplotlib.pyplot.plot(x, np.cos(x), '--g', label='cosin')
